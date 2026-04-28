@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDG 4: Quality Education - Access for All</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🎓 SDG 4</div>
+            <ul class="nav-menu">
+                <li><a href="#problem">Problem</a></li>
+                <li><a href="#solution">Solution</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#impact">Impact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Quality Education for All</h1>
+            <p>Sustainable Development Goal 4: Ensuring Inclusive and Equitable Quality Education</p>
+            <button class="cta-button" onclick="document.getElementById('problem').scrollIntoView()">Learn More</button>
+        </div>
+    </header>
+
+    <!-- Problem Section -->
+    <section id="problem" class="problem-section">
+        <div class="container">
+            <h2>The Problem: Educational Inequality</h2>
+            <p class="section-intro">Millions of children and adults worldwide lack access to quality education due to poverty, location, and systemic barriers.</p>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">258M</div>
+                    <div class="stat-label">Out-of-school children</div>
+                    <div class="stat-description">Children not receiving formal education</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">617M</div>
+                    <div class="stat-label">Low-skilled youth</div>
+                    <div class="stat-description">Youth without basic literacy</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">40%</div>
+                    <div class="stat-label">Rural gap</div>
+                    <div class="stat-description">Lower enrollment in rural areas</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">4:1</div>
+                    <div class="stat-label">Gender disparity</div>
+                    <div class="stat-description">Girls face 4x higher barriers</div>
+                </div>
+            </div>
+
+            <!-- Interactive Problem Viewer -->
+            <div class="problem-details">
+                <h3>Key Barriers to Education:</h3>
+                <div class="barriers-container">
+                    <div class="barrier-item" onclick="toggleDetail(this)">
+                        <span class="barrier-icon">💰</span>
+                        <span class="barrier-title">Poverty</span>
+                        <div class="barrier-detail" style="display:none">
+                            Many families cannot afford school fees, uniforms, and materials. Children work instead of attending school.
+                        </div>
+                    </div>
+                    <div class="barrier-item" onclick="toggleDetail(this)">
+                        <span class="barrier-icon">📍</span>
+                        <span class="barrier-title">Location</span>
+                        <div class="barrier-detail" style="display:none">
+                            Rural and remote areas lack schools and qualified teachers, forcing long commutes.
+                        </div>
+                    </div>
+                    <div class="barrier-item" onclick="toggleDetail(this)">
+                        <span class="barrier-icon">♀️</span>
+                        <span class="barrier-title">Gender Discrimination</span>
+                        <div class="barrier-detail" style="display:none">
+                            Girls face cultural barriers, early marriage, and unsafe learning environments.
+                        </div>
+                    </div>
+                    <div class="barrier-item" onclick="toggleDetail(this)">
+                        <span class="barrier-icon">🚫</span>
+                        <span class="barrier-title">Disability</span>
+                        <div class="barrier-detail" style="display:none">
+                            Schools lack accessibility and support for students with disabilities.
+                        </div>
+                    </div>
+                    <div class="barrier-item" onclick="toggleDetail(this)">
+                        <span class="barrier-icon">🌍</span>
+                        <span class="barrier-title">Conflict & Crisis</span>
+                        <div class="barrier-detail" style="display:none">
+                            Wars and natural disasters destroy schools and displace millions of students.
+                        </div>
+                    </div>
+                    <div class="barrier-item" onclick="toggleDetail(this)">
+                        <span class="barrier-icon">👨‍🏫</span>
+                        <span class="barrier-title">Teacher Shortage</span>
+                        <div class="barrier-detail" style="display:none">
+                            Insufficient trained teachers, especially in disadvantaged regions.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section id="solution" class="solution-section">
+        <div class="container">
+            <h2>Our Solution: Digital Learning Platform</h2>
+            <p class="section-intro">An interactive platform bringing quality education to underserved communities worldwide.</p>
+
+            <!-- Solution Features -->
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Mobile Access</h3>
+                    <p>Learn anywhere, anytime on any device. Works offline to bridge the digital divide.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3>Multilingual</h3>
+                    <p>Content available in 50+ languages to reach diverse communities globally.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💜</div>
+                    <h3>100% Free</h3>
+                    <p>No subscription fees or hidden costs. Education is a right, not a privilege.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎓</div>
+                    <h3>Expert-Led Courses</h3>
+                    <p>Quality education created by educators and experts from leading institutions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3>Community Support</h3>
+                    <p>Peer learning, mentors, and local learning circles for collaborative education.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Progress Tracking</h3>
+                    <p>Personalized learning paths with certificates to boost employment prospects.</p>
+                </div>
+            </div>
+
+            <!-- Interactive Course Viewer -->
+            <div class="courses-section">
+                <h3>Available Courses</h3>
+                <div class="course-filters">
+                    <button class="filter-btn active" onclick="filterCourses('all')">All</button>
+                    <button class="filter-btn" onclick="filterCourses('fundamental')">Fundamental</button>
+                    <button class="filter-btn" onclick="filterCourses('vocational')">Vocational</button>
+                    <button class="filter-btn" onclick="filterCourses('adult')">Adult Learning</button>
+                </div>
+                <div class="courses-grid" id="coursesGrid">
+                    <!-- Courses will be generated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="resources-section">
+        <div class="container">
+            <h2>Learning Resources Library</h2>
+            <p class="section-intro">Explore our comprehensive collection of educational materials.</p>
+            
+            <div class="resource-tabs">
+                <button class="tab-btn active" onclick="switchTab('study-materials')">Study Materials</button>
+                <button class="tab-btn" onclick="switchTab('video-library')">Video Library</button>
+                <button class="tab-btn" onclick="switchTab('mentorship')">Mentorship</button>
+            </div>
+
+            <div id="study-materials" class="tab-content active">
+                <div class="resources-grid">
+                    <div class="resource-card">
+                        <span class="resource-icon">📚</span>
+                        <h4>E-Books</h4>
+                        <p>10,000+ free textbooks and educational materials</p>
+                    </div>
+                    <div class="resource-card">
+                        <span class="resource-icon">📝</span>
+                        <h4>Worksheets</h4>
+                        <p>Interactive exercises and practice problems</p>
+                    </div>
+                    <div class="resource-card">
+                        <span class="resource-icon">🗂️</span>
+                        <h4>Study Guides</h4>
+                        <p>Comprehensive guides for exam preparation</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="video-library" class="tab-content">
+                <div class="resources-grid">
+                    <div class="resource-card">
+                        <span class="resource-icon">🎥</span>
+                        <h4>Lectures</h4>
+                        <p>Expert video lectures from world-class educators</p>
+                    </div>
+                    <div class="resource-card">
+                        <span class="resource-icon">🎬</span>
+                        <h4>Tutorials</h4>
+                        <p>Step-by-step video tutorials for practical skills</p>
+                    </div>
+                    <div class="resource-card">
+                        <span class="resource-icon">🎞️</span>
+                        <h4>Documentaries</h4>
+                        <p>Educational documentaries on diverse topics</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="mentorship" class="tab-content">
+                <div class="resources-grid">
+                    <div class="resource-card">
+                        <span class="resource-icon">👨‍🎓</span>
+                        <h4>Peer Mentors</h4>
+                        <p>Connect with experienced learners as mentors</p>
+                    </div>
+                    <div class="resource-card">
+                        <span class="resource-icon">👩‍🏫</span>
+                        <h4>Expert Advisors</h4>
+                        <p>Get guidance from professionals in your field</p>
+                    </div>
+                    <div class="resource-card">
+                        <span class="resource-icon">🤝</span>
+                        <h4>Study Groups</h4>
+                        <p>Join communities of learners with shared goals</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="impact-section">
+        <div class="container">
+            <h2>Global Impact Dashboard</h2>
+            <p class="section-intro">See how quality education is transforming lives worldwide.</p>
+
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-counter" data-target="5000000">0</div>
+                    <div class="impact-label">Learners Reached</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-counter" data-target="120">0</div>
+                    <div class="impact-label">Countries</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-counter" data-target="15000">0</div>
+                    <div class="impact-label">Courses Available</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-counter" data-target="500000">0</div>
+                    <div class="impact-label">Jobs Created</div>
+                </div>
+            </div>
+
+            <!-- Success Stories -->
+            <div class="stories-section">
+                <h3>Success Stories</h3>
+                <div class="stories-grid">
+                    <div class="story-card">
+                        <div class="story-avatar">👧</div>
+                        <h4>Amara - Nigeria</h4>
+                        <p>"Through this platform, I learned digital skills and now work as a web developer. Education changed my life!"</p>
+                    </div>
+                    <div class="story-card">
+                        <div class="story-avatar">👨</div>
+                        <h4>Raj - India</h4>
+                        <p>"Coming from a rural village, I had no access to quality education. Now I'm studying engineering online!"</p>
+                    </div>
+                    <div class="story-card">
+                        <div class="story-avatar">👩</div>
+                        <h4>Maria - Peru</h4>
+                        <p>"As a mother of 3, I can learn at my own pace. I'm building a small business with my new skills."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Join the Educational Revolution</h2>
+            <p>Be part of the movement to ensure quality education for everyone</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="openModal('signup')">Start Learning Now</button>
+                <button class="btn btn-secondary" onclick="openModal('volunteer')">Become a Volunteer</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('signup')">&times;</span>
+            <h2>Start Your Learning Journey</h2>
+            <form id="signupForm" onsubmit="handleSignup(event)">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <select required>
+                    <option value="">Select Your Interest</option>
+                    <option value="fundamental">Fundamental Education</option>
+                    <option value="vocational">Vocational Skills</option>
+                    <option value="academic">Academic Excellence</option>
+                    <option value="adult">Adult Learning</option>
+                </select>
+                <button type="submit" class="btn btn-primary">Register</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Volunteer Modal -->
+    <div id="volunteerModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('volunteer')">&times;</span>
+            <h2>Become a Volunteer Educator</h2>
+            <form id="volunteerForm" onsubmit="handleVolunteer(event)">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="Area of Expertise" required>
+                <textarea placeholder="Tell us about yourself..." required></textarea>
+                <button type="submit" class="btn btn-primary">Apply Now</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <p>Dedicated to SDG 4: Quality Education for all. Breaking barriers to learning.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#problem">The Problem</a></li>
+                        <li><a href="#solution">Our Solution</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Twitter</a>
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SDG 4 Initiative - Quality Education for All. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
